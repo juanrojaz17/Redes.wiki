@@ -41,5 +41,5 @@ Otros Servicios Relevantes:
 
 Configuración en CISCO Packet Tracer:
 
-> > NAT: Configura NAT en el router para permitir que los dispositivos de la red local accedan a internet utilizando una única dirección IP pública.
-> > Firewall: Configura reglas de firewall en el router para proteger la red de accesos no autorizados
+> - NAT: Configura NAT en el router para permitir que los dispositivos de la red local accedan a internet utilizando una única dirección IP pública.
+> - Firewall: Configura reglas de firewall en el router para proteger la red de accesos no autorizados
