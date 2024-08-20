@@ -23,14 +23,14 @@ Configuración de DNS (Sistema de Nombres de Dominio):
 
 > El servicio DNS es esencial para la navegación por internet, ya que traduce los nombres de dominio (como disneyplus.com) en direcciones IP que los dispositivos pueden entender. Esto permite a los usuarios acceder a sitios web utilizando nombres de dominio en lugar de direcciones IP.
 
-> > Configuración en CISCO Packet Tracer:
+Configuración en CISCO Packet Tracer:
 
-> > > 1. Acceder al Router:
-> > > > Haz clic en el router (HomeRouter-PT-AC) y selecciona la pestaña “Config”.
-> > > 2. Configurar el Servidor DNS:
-> > > > En la sección “DNS”, habilita el servicio DNS.
-> > > 3. Añadir Entradas DNS:
-> > > > Añade una entrada para disneyplus.com con la dirección IP correspondiente (por ejemplo, 198.51.100.1).
+> 1. Acceder al Router:
+> > Haz clic en el router (HomeRouter-PT-AC) y selecciona la pestaña “Config”.
+> 2. Configurar el Servidor DNS:
+> > En la sección “DNS”, habilita el servicio DNS.
+> 3. Añadir Entradas DNS:
+> > Añade una entrada para disneyplus.com con la dirección IP correspondiente (por ejemplo, 198.51.100.1).
 Importancia: El servicio DNS facilita la navegación por internet al permitir que los usuarios utilicen nombres de dominio fáciles de recordar en lugar de direcciones IP numéricas. Esto mejora la usabilidad y la experiencia del usuario, permitiendo un acceso rápido y sencillo a sitios web como DisneyPlus.
 
 Servidor:
@@ -39,7 +39,7 @@ Servidor:
 Otros Servicios Relevantes:
 > Además de DHCP y DNS, otros servicios como NAT (Traducción de Direcciones de Red) y firewall son importantes para la seguridad y funcionalidad de la red. NAT permite que múltiples dispositivos en la red local compartan una única dirección IP pública, mejorando la seguridad y eficiencia del uso de direcciones IP. Los firewalls protegen la red de accesos no autorizados y ataques externos, asegurando que solo el tráfico autorizado pueda entrar o salir de la red.
 
-> > Configuración en CISCO Packet Tracer:
+Configuración en CISCO Packet Tracer:
 
-> > > NAT: Configura NAT en el router para permitir que los dispositivos de la red local accedan a internet utilizando una única dirección IP pública.
-> > > Firewall: Configura reglas de firewall en el router para proteger la red de accesos no autorizados
+> > NAT: Configura NAT en el router para permitir que los dispositivos de la red local accedan a internet utilizando una única dirección IP pública.
+> > Firewall: Configura reglas de firewall en el router para proteger la red de accesos no autorizados
