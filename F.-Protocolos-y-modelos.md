@@ -1,6 +1,6 @@
 TCP/IP: 
 
-El Protocolo de Control de Transmisión/Protocolo de Internet (TCP/IP) es esencial para la comunicación en nuestra red. En el diseño de red que hemos creado, TCP/IP asegura que los datos se transmitan de manera eficiente y confiable entre los dispositivos de Fernando Pérez y el servidor de disneyplus.com.
+El Protocolo de Control de Transmisión/Protocolo de Internet (TCP/IP) es esencial para la comunicación en nuestra red. En el diseño de red que hemos creado, TCP/IP asegura que los datos se transmitan de manera eficiente y confiable entre los dispositivos [10,11] de Fernando Pérez y el servidor de disneyplus.com.
 
 > - Capa de Aplicación: Aquí es donde se ejecutan las aplicaciones que Fernando y su familia utilizan para acceder a disneyplus.com, como navegadores web.
 > - Capa de Transporte: TCP se encarga de dividir los datos en segmentos y asegurar que lleguen correctamente al destino. Esto es crucial para la transmisión de video en streaming.
@@ -9,7 +9,7 @@ El Protocolo de Control de Transmisión/Protocolo de Internet (TCP/IP) es esenci
 
 Modelo OSI:
 
-El Modelo de Interconexión de Sistemas Abiertos (OSI) e que ayuda a entender y diseñar redes de comunicación. Aunque no se implementa directamente, es útil para comprender cómo interactúan los diferentes componentes de la red.
+El Modelo de Interconexión de Sistemas Abiertos (OSI) e que ayuda a entender y diseñar redes de comunicación. Aunque no se implementa directamente, es útil para comprender cómo interactúan los diferentes componentes de la red. [9]
 
 > - Capa Física: Incluye los cables y conexiones físicas que conectan los dispositivos de Fernando a la red. En nuestro diseño, esto incluye los cables Ethernet que conectan el PC y el router.
 > Capa de Enlace de Datos: Asegura la transferencia de datos entre dispositivos en la misma red local, utilizando el router inalámbrico y el módem de cable.
