@@ -10,4 +10,4 @@ En este proyecto, hemos diseñado una solución integral para que Fernando Pére
 
 - Protocolos y Modelos: El uso de los protocolos TCP/IP y HTTP/HTTPS, junto con el modelo TCP/IP, garantiza una comunicación eficiente y segura. Estos protocolos son ampliamente adoptados y proporcionan fiabilidad, control de flujo y corrección de errores.
 
-En resumen, la solución propuesta proporciona una red doméstica robusta y eficiente que permite a la familia Pérez disfrutar de Disney+ sin interrupciones. Cada decisión ha sido cuidadosamente considerada para asegurar la mejor experiencia de usuario posible.
+En resumen, la solución propuesta proporciona una red doméstica eficiente que permite a la familia Pérez disfrutar de Disney+ sin interrupciones.
