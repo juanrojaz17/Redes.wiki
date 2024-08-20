@@ -9,3 +9,4 @@
 9. Concepto.de, “Modelo OSI: Concepto, cómo funciona, para qué sirve y capas,” 2023. Recuperado de Concepto.de.
 10. A. Estrada Corona, “Protocolos TCP/IP de Internet,” Revista Digital Universitaria, vol. 5, no. 8, 2004. Recuperado de UNAM.
 11. IT Masters Mag, “Protocolos TCP/IP: Clave para una Internet Segura,” 2023. Recuperado de IT Masters Mag.
+12. A. S. Tanenbaum y D. J. Wetherall, Redes de Computadoras, 5ª ed., Pearson, 2011.
