@@ -3,10 +3,10 @@ En el diseño de red para Fernando Pérez y su familia, es fundamental configura
 > Arquitectura de Red
 > > La arquitectura de red utilizada en este diseño es una combinación de LAN (Red de Área Local) y WLAN (Red de Área Local Inalámbrica), conectadas a una WAN (Red de Área Amplia) a través de un módem de cable. Esta arquitectura permite que todos los dispositivos de la red doméstica se conecten entre sí y accedan a internet de manera eficiente. La LAN proporciona conexiones por cable para dispositivos fijos como la PC, mientras que la WLAN ofrece conectividad inalámbrica para dispositivos móviles como la laptop y el smartphone. La WAN, representada por la conexión a internet, permite el acceso a servicios en línea como DisneyPlus.
 
-> Configuración de DHCP (Protocolo de Configuración Dinámica de Host)
-> > El servicio DHCP es crucial para la gestión de direcciones IP en la red doméstica. DHCP asigna automáticamente direcciones IP privadas a los dispositivos dentro de la LAN, asegurando que cada uno tenga una dirección única y válida sin conflictos.
+Configuración de DHCP (Protocolo de Configuración Dinámica de Host)
+> El servicio DHCP es crucial para la gestión de direcciones IP en la red doméstica. DHCP asigna automáticamente direcciones IP privadas a los dispositivos dentro de la LAN, asegurando que cada uno tenga una dirección única y válida sin conflictos.
 
-> Configuración en CISCO Packet Tracer:
+Configuración en CISCO Packet Tracer:
 
 1. Acceder al Router:
 > Haz clic en el router (HomeRouter-PT-AC) y selecciona la pestaña “Config”.
@@ -19,18 +19,18 @@ En el diseño de red para Fernando Pérez y su familia, es fundamental configura
 
 Importancia: El servicio DHCP simplifica la administración de la red al asignar automáticamente direcciones IP a los dispositivos. Esto asegura que cada dispositivo tenga una dirección IP única y válida, evitando conflictos y facilitando la conexión a la red. Además, permite una fácil expansión de la red, ya que los nuevos dispositivos se configuran automáticamente.
 
-> Configuración de DNS (Sistema de Nombres de Dominio):
+Configuración de DNS (Sistema de Nombres de Dominio):
 
-> > El servicio DNS es esencial para la navegación por internet, ya que traduce los nombres de dominio (como disneyplus.com) en direcciones IP que los dispositivos pueden entender. Esto permite a los usuarios acceder a sitios web utilizando nombres de dominio en lugar de direcciones IP.
+> El servicio DNS es esencial para la navegación por internet, ya que traduce los nombres de dominio (como disneyplus.com) en direcciones IP que los dispositivos pueden entender. Esto permite a los usuarios acceder a sitios web utilizando nombres de dominio en lugar de direcciones IP.
 
-> > > Configuración en CISCO Packet Tracer:
+> > Configuración en CISCO Packet Tracer:
 
-> > > > 1. Acceder al Router:
-> > > > > Haz clic en el router (HomeRouter-PT-AC) y selecciona la pestaña “Config”.
-> > > > 2. Configurar el Servidor DNS:
-> > > > > En la sección “DNS”, habilita el servicio DNS.
-> > > > 3. Añadir Entradas DNS:
-> > > > > Añade una entrada para disneyplus.com con la dirección IP correspondiente (por ejemplo, 198.51.100.1).
+> > > 1. Acceder al Router:
+> > > > Haz clic en el router (HomeRouter-PT-AC) y selecciona la pestaña “Config”.
+> > > 2. Configurar el Servidor DNS:
+> > > > En la sección “DNS”, habilita el servicio DNS.
+> > > 3. Añadir Entradas DNS:
+> > > > Añade una entrada para disneyplus.com con la dirección IP correspondiente (por ejemplo, 198.51.100.1).
 Importancia: El servicio DNS facilita la navegación por internet al permitir que los usuarios utilicen nombres de dominio fáciles de recordar en lugar de direcciones IP numéricas. Esto mejora la usabilidad y la experiencia del usuario, permitiendo un acceso rápido y sencillo a sitios web como DisneyPlus.
 
 Servidor:
